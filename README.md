@@ -6,12 +6,6 @@
 ---
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=EnfityBro&#x26;theme=tokyonight&#x26;hide_border=true&#x26;locale=en" height="170" alt="Streak">
-</div>
-
----
-
-<div align="center">
   <h3>🔗 Contact me</h3>
   <a href="https://t.me/enfity_games"><img src="https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white&style=for-the-badge" alt="Telegram"></a>
   <a href="https://dalink.to/enfity"><img src="https://img.shields.io/badge/Donation-6B46C1?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Donation"></a>
