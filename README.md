@@ -1,7 +1,19 @@
+<h1 align="center">I'm Enfity, aka EnfityBro, a C# and Unity developer</h1>
+
 <div align="center">
-  <h1>Enfity aka EnfityBro | I create games and tools</h1>
-  <img src="https://skillicons.dev/icons?i=unity,cs,visualstudio,github,windows&perline=8" alt="Skills"/>
+  <h3>📚 My skills</h3>
+  <img src="https://skillicons.dev/icons?i=unity,dotnet,cs,visualstudio,github,mysql&perline=8" alt="Skills"/>
 </div>
+
+---
+
+<h3 align="center">🔭 About me</h3>
+  <ul align="left">
+    <li>💡 I always find solutions to issues</li>
+    <li>📖 I'm improving my skills and exploring new things everyday</li>
+    <li>💼 My work is based on .NET projects</li>
+    <li>🎮 My hobby is making games on Unity</li>
+  </ul>
 
 ---
 
