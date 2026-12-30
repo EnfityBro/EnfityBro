@@ -3,9 +3,9 @@
 <h3 align="center">🔭 About me</h3>
 <ul align="left">
   <li>💡 I always find solutions to issues</li>
-  <li>📖 I'm improving my skills and exploring new things everyday</li>
+  <li>📖 I'm improving my skills and learning something new every day</li>
   <li>💼 My work is based on .NET projects</li>
-  <li>🎮 My hobby is making games on Unity</li>
+  <li>🎮 My hobby is making games in Unity</li>
 </ul>
 
 ---
@@ -19,7 +19,7 @@
 
 <div align="center">
   <h3>📊 My stats</h3>
-  <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=EnfityBro&theme=tokyonight&hide_border=true&mode=weekly" alt="GitHub Streak" /></a>
+  <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=EnfityBro&theme=tokyonight-duo&hide_border=true&mode=weekly" alt="GitHub Streak" /></a>
 </div>
 
 ---
