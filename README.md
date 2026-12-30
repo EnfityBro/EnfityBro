@@ -1,5 +1,15 @@
 <h1 align="center">I'm Enfity, aka EnfityBro, a C# and Unity developer</h1>
 
+<h3 align="center">🔭 About me</h3>
+<ul align="left">
+  <li>💡 I always find solutions to issues</li>
+  <li>📖 I'm improving my skills and exploring new things everyday</li>
+  <li>💼 My work is based on .NET projects</li>
+  <li>🎮 My hobby is making games on Unity</li>
+</ul>
+
+---
+
 <div align="center">
   <h3>📚 My skills</h3>
   <img src="https://skillicons.dev/icons?i=unity,dotnet,cs,visualstudio,github,mysql&perline=8" alt="Skills"/>
@@ -7,13 +17,10 @@
 
 ---
 
-<h3 align="center">🔭 About me</h3>
-  <ul align="left">
-    <li>💡 I always find solutions to issues</li>
-    <li>📖 I'm improving my skills and exploring new things everyday</li>
-    <li>💼 My work is based on .NET projects</li>
-    <li>🎮 My hobby is making games on Unity</li>
-  </ul>
+<div align="center">
+  <h3>📊 My stats</h3>
+  <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=EnfityBro&theme=tokyonight&hide_border=true&mode=weekly" alt="GitHub Streak" /></a>
+</div>
 
 ---
 
